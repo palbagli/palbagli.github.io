@@ -26,11 +26,11 @@ author:
   avatar           : "profile_grey_centered.png" # "profile_grey _centered(1).png"
   name             : "Pinjas Albagli"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Candidate, LSE"
-  location         : "London"
+  bio              : "Assistant Professor, USM"
+  location         : "Santiago, Chile"
   employer         : 
   uri              : # URL
-  email            : "p.m.albagli@lse.ac.uk" 
+  email            : "pinjas.albagli@usm.cl" 
 
   # Academic websites
   academia         : # URL
