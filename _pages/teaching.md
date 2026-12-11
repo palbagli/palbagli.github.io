@@ -9,11 +9,13 @@ author_profile: true
 
 ### Lecturer, 2026
 - Econometrics
+- Microeconomics I
 
 ## Universidad de los Andes, Chile
 
 ### Lecturer, 2026
 - Econometrics
+- Microeconomics I
 
 ## The London School of Economics and Political Science
 
