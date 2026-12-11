@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor in Economics at Universidad Técnica Federico Santa María in Chile ([USM](https://comercial.usm.cl)) and a Research Associate at the Centre for Economic Performance ([CEP](https://cep.lse.ac.uk/_new/people/person.asp?id=11206)) in the UK.
+I am an Assistant Professor of Economics and Econometrics at Universidad Técnica Federico Santa María in Chile ([USM](https://comercial.usm.cl)) and a Research Associate at the Centre for Economic Performance ([CEP](https://cep.lse.ac.uk/_new/people/person.asp?id=11206)) in the UK.
 
 My research combines **structural and reduced-form** approaches in **labor and applied microeconomics** to study how different **frictions and policies** shape **labor-market and educational outcomes**. I work on questions related to wage setting, labor-market power, and the evaluation of public policies.
 
