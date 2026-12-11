@@ -9,14 +9,6 @@ author_profile: true
   You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
 {% endif %}
 
-## Job Market Paper
-
-- **[Estimating Labor Market Power from Job Applications](https://palbagli.github.io/files/jmp/job_apps.pdf)**
-<br>
-November 2025.
-<br>
-[[Online appendix](https://palbagli.github.io/files/jmp/job_apps_online_app.pdf)]
-
 ## Peer-Reviewed Publications
 
 - **[Changing Jobs: Worker Mobility and Wages in the UK Labour Market](https://doi.org/10.1111/ecca.70067)**
@@ -50,6 +42,12 @@ May 2026.
 <br>
 April 2026.
 Revise and resubmit, ***ILR Review***.
+
+- **[Estimating Labor Market Power from Job Applications](https://palbagli.github.io/files/jmp/job_apps.pdf)**
+<br>
+November 2025.
+<br>
+[[Online appendix](https://palbagli.github.io/files/jmp/job_apps_online_app.pdf)]
 
 ## Work in Progress
 
